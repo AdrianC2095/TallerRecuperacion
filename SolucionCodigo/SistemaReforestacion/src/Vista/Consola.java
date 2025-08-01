@@ -1,7 +1,7 @@
 package Vista;
 public class Consola {
     public static void mostrarBienvenida() {
-        System.out.println("🌳 Bienvenido al Sistema Loja Verde 2025 🌳");
+        System.out.println("Bienvenido al Sistema Loja Verde 2025");
     }
 
     public static void mostrarMenu() {
